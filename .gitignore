@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local generated artifacts
+outputs/
+sources/ocr_pages/
+sources/*.sample.md
+sources/*.sample_meta.json
+
+# Large local source documents
+sources/*.pdf
+sources/*.ocr.md
+sources/*.ocr.search.txt
+sources/*.ocr_meta.json
+
+# Local environment
+.env
+.venv/
+venv/

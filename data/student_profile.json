@@ -1,0 +1,19 @@
+{
+  "name": "user",
+  "undergraduate_major": "过程装备与控制工程",
+  "target_region": "广东",
+  "math_level": "一般",
+  "career_priority": "工资高",
+  "preferred_exam_style": "尽量保持专业连续性，避免高风险硬跨",
+  "constraints": [
+    "本科背景与机械、能源、过程装备、控制相关",
+    "数学基础一般，专业选择需要兼顾考试可行性",
+    "目标地区为广东，专业判断应贴合广东十五五产业方向",
+    "职业目标偏高薪，应优先选择新能源、储能、智能制造、控制等薪资弹性较强方向"
+  ],
+  "default_recommendation": {
+    "primary": "085800 能源动力",
+    "secondary": "085500 机械",
+    "sprint": "085400 电子信息/控制工程"
+  }
+}

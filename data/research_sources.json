@@ -1,0 +1,46 @@
+{
+  "last_checked": "2026-06-18",
+  "sources": [
+    {
+      "title": "中国研究生招生信息网",
+      "url": "https://yz.chsi.com.cn/",
+      "type": "official",
+      "notes": "用于最终核对招生单位、专业目录、考试科目和报名信息。"
+    },
+    {
+      "title": "华南理工大学研究生招生网",
+      "url": "https://yz.scut.edu.cn/",
+      "type": "official",
+      "notes": "官方研究生招生入口，需以当年硕士招生专业目录为准。"
+    },
+    {
+      "title": "广东工业大学研究生招生信息网",
+      "url": "https://yzw.gdut.edu.cn/",
+      "type": "official",
+      "notes": "官方研究生招生入口，需以当年硕士招生专业目录为准。"
+    },
+    {
+      "title": "深圳大学研究生招生网",
+      "url": "https://yz.szu.edu.cn/",
+      "type": "official",
+      "notes": "官方研究生招生入口，需以当年硕士招生专业目录为准。"
+    },
+    {
+      "title": "广州大学研究生院",
+      "url": "https://yjsy.gzhu.edu.cn/",
+      "type": "official",
+      "notes": "官方研究生招生入口，需以当年硕士招生专业目录为准。"
+    },
+    {
+      "title": "广东省国民经济和社会发展第十五个五年规划纲要",
+      "url": "sources/guangdong_15th_five_year_plan.pdf",
+      "type": "local_source",
+      "notes": "用户提供的扫描版 PDF 原件，已纳入 agent 资料库。"
+    }
+  ],
+  "verification_policy": [
+    "专业和学校建议只作为初筛。",
+    "正式报考前必须重新打开官方招生专业目录核对考试科目、招生人数、复试科目和备注限制。",
+    "若官方目录与本地规则冲突，以官方目录为准。"
+  ]
+}

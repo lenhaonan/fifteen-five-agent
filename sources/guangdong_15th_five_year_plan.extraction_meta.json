@@ -1,0 +1,9 @@
+{
+  "input": "D:\\学习\\高数\\fifteen_five_agent\\sources\\guangdong_15th_five_year_plan.pdf",
+  "output": null,
+  "total_pdf_pages": 177,
+  "inspected_pages": 5,
+  "total_chars": 0,
+  "nonempty_pages": 0,
+  "note": "If total_chars is very low, the PDF is scanned and requires OCR before full-text search."
+}
